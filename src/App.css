@@ -1,3 +1,26 @@
-h1{
-  color:blue
+
+.App {
+  text-align: center;
+  min-height: 100vh;
+}
+
+.App h1 {
+  color: rgb(158, 207, 44);
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+nav {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: blue;
+  text-decoration: underline;
+  margin: 0 5px;
+}
+
+nav a:hover {
+  color: green;
 }
